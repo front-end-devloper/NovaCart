@@ -1,0 +1,59 @@
+$bg: #f4f1ea;
+$panel: #ffffff;
+$text: #1e2329;
+$muted: #6f7783;
+$brand: #0a7a5a;
+$accent: #f2a130;
+$border: #d8dcd2;
+
+:root {
+  --bg: #{$bg};
+  --panel: #{$panel};
+  --text: #{$text};
+  --muted: #{$muted};
+  --brand: #{$brand};
+  --accent: #{$accent};
+  --border: #{$border};
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.container {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+}
+
+.btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.62rem 0.95rem;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 700;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.9rem;
+
+  .price {
+    font-size: 1.2rem;
+    font-weight: 800;
+  }
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
